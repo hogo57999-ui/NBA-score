@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตารางการแข่งขัน NBA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ตารางการแข่งขัน NBA</h1>
+    </header>
+
+    <section class="standings">
+        <h2>อันดับทีม</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>อันดับ</th>
+                    <th>ทีม</th>
+                    <th>ชนะ</th>
+                    <th>แพ้</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Los Angeles Lakers</td>
+                    <td>50</td>
+                    <td>22</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Golden State Warriors</td>
+                    <td>48</td>
+                    <td>24</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Boston Celtics</td>
+                    <td>46</td>
+                    <td>26</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="schedule">
+        <h2>ตารางแข่ง</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>เวลา</th>
+                    <th>ทีมเหย้า</th>
+                    <th>ทีมเยือน</th>
+                    <th>สกอร์</th>
+                </tr>
+            </thead>
+            <tbody id="schedule-body">
+                <tr>
+                    <td>2 ก.ย. 19:00</td>
+                    <td>Los Angeles Lakers</td>
+                    <td>Boston Celtics</td>
+                    <td>102 - 98</td>
+                </tr>
+                <tr>
+                    <td>2 ก.ย. 21:00</td>
+                    <td>Golden State Warriors</td>
+                    <td>Miami Heat</td>
+                    <td>110 - 105</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="teams">
+        <h2>รายละเอียดทีม</h2>
+        <div class="team-card">
+            <h3>Los Angeles Lakers</h3>
+            <ul>
+                <li>LeBron James</li>
+                <li>Anthony Davis</li>
+                <li>Russell Westbrook</li>
+            </ul>
+        </div>
+        <div class="team-card">
+            <h3>Golden State Warriors</h3>
+            <ul>
+                <li>Stephen Curry</li>
+                <li>Klay Thompson</li>
+                <li>Draymond Green</li>
+            </ul>
+        </div>
+        <div class="team-card">
+            <h3>Boston Celtics</h3>
+            <ul>
+                <li>Jayson Tatum</li>
+                <li>Jaylen Brown</li>
+                <li>Marcus Smart</li>
+            </ul>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
